@@ -1,0 +1,10 @@
+.build/
+dist/*.dmg
+dist/*.zip
+
+HANDOFF*.md
+.env*
+*.log
+.DS_Store
+*.key
+*.pem
